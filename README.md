@@ -141,6 +141,7 @@
 | [2642-design-graph-with-shortest-path-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2642-design-graph-with-shortest-path-calculator) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3607-power-grid-maintenance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3607-power-grid-maintenance) |
+| [3650-minimum-cost-path-with-edge-reversals](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## String
 |  |
 | ------- |
@@ -257,6 +258,7 @@
 | [3243-shortest-distance-after-road-addition-queries-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
 | [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 | [3607-power-grid-maintenance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3607-power-grid-maintenance) |
+| [3650-minimum-cost-path-with-edge-reversals](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -275,6 +277,7 @@
 | [2642-design-graph-with-shortest-path-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2642-design-graph-with-shortest-path-calculator) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
+| [3650-minimum-cost-path-with-edge-reversals](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
