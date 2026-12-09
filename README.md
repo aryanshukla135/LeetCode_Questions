@@ -77,6 +77,7 @@
 | [2101-detonate-the-maximum-bombs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2101-detonate-the-maximum-bombs) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2136-earliest-possible-day-of-full-bloom) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2256-minimum-average-difference](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2256-minimum-average-difference) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
@@ -110,6 +111,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2301-match-substring-after-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -366,6 +368,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1267-count-servers-that-communicate) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 ## Topological Sort
 |  |
 | ------- |
@@ -408,6 +411,7 @@
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2136-earliest-possible-day-of-full-bloom) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2285-maximum-total-importance-of-roads](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2285-maximum-total-importance-of-roads) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
