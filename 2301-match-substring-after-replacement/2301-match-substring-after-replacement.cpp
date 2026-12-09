@@ -22,7 +22,6 @@ public:
                         }
                     }
                 }
-                cout<<j<<" ";
                 if(j == sub.size()){
                     return true ;
                 }
