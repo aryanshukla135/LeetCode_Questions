@@ -119,6 +119,7 @@
 | ------- |
 | [0991-broken-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1201-ugly-number-iii) |
+| [1323-maximum-69-number](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1323-maximum-69-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2101-detonate-the-maximum-bombs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2101-detonate-the-maximum-bombs) |
 | [3360-stone-removal-game](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3360-stone-removal-game) |
@@ -401,6 +402,7 @@
 | ------- |
 | [0948-bag-of-tokens](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0948-bag-of-tokens) |
 | [0991-broken-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0991-broken-calculator) |
+| [1323-maximum-69-number](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1323-maximum-69-number) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2136-earliest-possible-day-of-full-bloom) |
