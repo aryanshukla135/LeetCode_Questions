@@ -117,6 +117,7 @@
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2295-replace-elements-in-an-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2301-match-substring-after-replacement) |
+| [2405-optimal-partition-of-string](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2405-optimal-partition-of-string) |
 | [2747-count-zero-request-servers](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2747-count-zero-request-servers) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -183,6 +184,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2301-match-substring-after-replacement) |
+| [2405-optimal-partition-of-string](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2405-optimal-partition-of-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2976-minimum-cost-to-convert-string-i) |
@@ -423,6 +425,7 @@
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2285-maximum-total-importance-of-roads](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2285-maximum-total-importance-of-roads) |
+| [2405-optimal-partition-of-string](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2405-optimal-partition-of-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3789-minimum-cost-to-acquire-required-items) |
