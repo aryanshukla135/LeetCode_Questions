@@ -71,6 +71,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
+| [1833-maximum-ice-cream-bars](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1833-maximum-ice-cream-bars) |
 | [1882-process-tasks-using-servers](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1882-process-tasks-using-servers) |
 | [2050-parallel-courses-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2050-parallel-courses-iii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -277,6 +278,7 @@
 | [1094-car-pooling](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1094-car-pooling) |
 | [1202-smallest-string-with-swaps](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1833-maximum-ice-cream-bars](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1833-maximum-ice-cream-bars) |
 | [2092-find-all-people-with-secret](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2092-find-all-people-with-secret) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
@@ -415,6 +417,7 @@
 | [0991-broken-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0991-broken-calculator) |
 | [1323-maximum-69-number](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1323-maximum-69-number) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1833-maximum-ice-cream-bars](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1833-maximum-ice-cream-bars) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
@@ -507,4 +510,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2301-match-substring-after-replacement) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
