@@ -135,6 +135,7 @@
 | [1201-ugly-number-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1201-ugly-number-iii) |
 | [1323-maximum-69-number](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1323-maximum-69-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2101-detonate-the-maximum-bombs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2101-detonate-the-maximum-bombs) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [3360-stone-removal-game](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3360-stone-removal-game) |
@@ -188,6 +189,7 @@
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1625-lexicographically-smallest-string-after-applying-operations) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -436,6 +438,7 @@
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1833-maximum-ice-cream-bars](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1833-maximum-ice-cream-bars) |
+| [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
@@ -535,4 +538,8 @@
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1833-maximum-ice-cream-bars) |
+## Game Theory
+|  |
+| ------- |
+| [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 <!---LeetCode Topics End-->
