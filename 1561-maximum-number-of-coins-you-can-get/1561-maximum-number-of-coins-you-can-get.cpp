@@ -2,19 +2,18 @@ class Solution {
 public:
     int maxCoins(vector<int>& piles) {
         int n = piles.size();
+        int i =0 ; 
+        int j = n-2 ;
+        int ans = 0;
         sort(piles.begin(),piles.end());
-        int i =0 ;
-        int j =n-1 ;
-
-        int sum =0 ;
-        while(i<j){
-            sum += piles[j-1];
-            j-=2;
-            i++;
-
+        for(int i : piles){
+            cout<<i<<" ";
         }
-        return sum ;
+        while(i<j){
+            ans += piles[j];
+            j-=2 ;
+            i++;
+        }
+        return ans ;
     }
 };
-
-// 1 2 2 4 7 8
