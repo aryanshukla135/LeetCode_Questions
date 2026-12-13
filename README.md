@@ -72,6 +72,7 @@
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1642-furthest-building-you-can-reach](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1642-furthest-building-you-can-reach) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1793-maximum-score-of-a-good-subarray) |
@@ -176,6 +177,7 @@
 | ------- |
 | [1094-car-pooling](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1094-car-pooling) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1642-furthest-building-you-can-reach](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1642-furthest-building-you-can-reach) |
 | [1882-process-tasks-using-servers](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1882-process-tasks-using-servers) |
 | [2285-maximum-total-importance-of-roads](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2285-maximum-total-importance-of-roads) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
@@ -449,6 +451,7 @@
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1642-furthest-building-you-can-reach](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1642-furthest-building-you-can-reach) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1833-maximum-ice-cream-bars](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1833-maximum-ice-cream-bars) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1921-eliminate-maximum-number-of-monsters) |
