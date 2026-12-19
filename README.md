@@ -58,6 +58,7 @@
 | [0399-evaluate-division](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0399-evaluate-division) |
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0624-maximum-distance-in-arrays) |
+| [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0815-bus-routes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0815-bus-routes) |
@@ -306,6 +307,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0209-minimum-size-subarray-sum) |
+| [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [1201-ugly-number-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1793-maximum-score-of-a-good-subarray) |
@@ -443,6 +445,7 @@
 ## Design
 |  |
 | ------- |
+| [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [2642-design-graph-with-shortest-path-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2642-design-graph-with-shortest-path-calculator) |
 ## Simulation
 |  |
@@ -455,6 +458,7 @@
 ## Ordered Set
 |  |
 | ------- |
+| [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3607-power-grid-maintenance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3607-power-grid-maintenance) |
 ## Prefix Sum
@@ -515,6 +519,7 @@
 ## Segment Tree
 |  |
 | ------- |
+| [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Queue
 |  |
