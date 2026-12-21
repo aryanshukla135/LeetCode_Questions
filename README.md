@@ -83,6 +83,7 @@
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1833-maximum-ice-cream-bars](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1833-maximum-ice-cream-bars) |
+| [1854-maximum-population-year](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1854-maximum-population-year) |
 | [1882-process-tasks-using-servers](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1882-process-tasks-using-servers) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [1943-describe-the-painting](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1943-describe-the-painting) |
@@ -443,6 +444,7 @@
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1267-count-servers-that-communicate](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1267-count-servers-that-communicate) |
+| [1854-maximum-population-year](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1854-maximum-population-year) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Topological Sort
@@ -484,6 +486,7 @@
 | [0732-my-calendar-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0732-my-calendar-iii) |
 | [1094-car-pooling](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1094-car-pooling) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1854-maximum-population-year](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1854-maximum-population-year) |
 | [1943-describe-the-painting](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1943-describe-the-painting) |
 | [2256-minimum-average-difference](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2256-minimum-average-difference) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2971-find-polygon-with-the-largest-perimeter) |
