@@ -167,6 +167,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2050-parallel-courses-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2050-parallel-courses-iii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -211,6 +212,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1844-replace-all-digits-with-characters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
