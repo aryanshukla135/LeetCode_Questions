@@ -63,6 +63,7 @@
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0815-bus-routes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0815-bus-routes) |
+| [0817-linked-list-components](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0817-linked-list-components) |
 | [0839-similar-string-groups](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0839-similar-string-groups) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0948-bag-of-tokens) |
@@ -132,6 +133,7 @@
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
 | [0815-bus-routes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0815-bus-routes) |
+| [0817-linked-list-components](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0817-linked-list-components) |
 | [0839-similar-string-groups](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0839-similar-string-groups) |
 | [1202-smallest-string-with-swaps](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
@@ -647,4 +649,8 @@
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0986-interval-list-intersections) |
+## Linked List
+|  |
+| ------- |
+| [0817-linked-list-components](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0817-linked-list-components) |
 <!---LeetCode Topics End-->
