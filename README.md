@@ -58,6 +58,7 @@
 | [0399-evaluate-division](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0399-evaluate-division) |
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0624-maximum-distance-in-arrays) |
+| [0641-design-circular-deque](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0641-design-circular-deque) |
 | [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0731-my-calendar-ii) |
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
@@ -466,6 +467,7 @@
 ## Design
 |  |
 | ------- |
+| [0641-design-circular-deque](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0641-design-circular-deque) |
 | [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0732-my-calendar-iii) |
@@ -558,6 +560,7 @@
 ## Queue
 |  |
 | ------- |
+| [0641-design-circular-deque](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0641-design-circular-deque) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
@@ -652,5 +655,6 @@
 ## Linked List
 |  |
 | ------- |
+| [0641-design-circular-deque](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0641-design-circular-deque) |
 | [0817-linked-list-components](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0817-linked-list-components) |
 <!---LeetCode Topics End-->
