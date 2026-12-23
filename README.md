@@ -81,6 +81,7 @@
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1642-furthest-building-you-can-reach](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1642-furthest-building-you-can-reach) |
+| [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1793-maximum-score-of-a-good-subarray) |
@@ -474,6 +475,7 @@
 | [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0732-my-calendar-iii) |
+| [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
 | [2642-design-graph-with-shortest-path-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2642-design-graph-with-shortest-path-calculator) |
 ## Simulation
 |  |
@@ -564,6 +566,7 @@
 |  |
 | ------- |
 | [0641-design-circular-deque](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0641-design-circular-deque) |
+| [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
@@ -661,4 +664,13 @@
 | [0641-design-circular-deque](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0641-design-circular-deque) |
 | [0817-linked-list-components](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0817-linked-list-components) |
 | [1669-merge-in-between-linked-lists](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1669-merge-in-between-linked-lists) |
+| [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
+## Data Stream
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
