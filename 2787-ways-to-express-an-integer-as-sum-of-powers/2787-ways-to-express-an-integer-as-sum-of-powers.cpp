@@ -11,10 +11,11 @@ public:
         int cnt =0 ;
         for(int i = start; ; i++) {
             long long val = 1;
-            for(int j = 0; j < x; j++) {
-                val *= i;
-                if(val > n) break;
-            }
+            // for(int j = 0; j < x; j++) {
+            //     val *= i;
+            //     if(val > n) break;
+            // }
+            val = pow(i,x);
             if(val > n) break;
             cnt = (cnt +solve(n - val, x, i + 1,dp)) % mod;
         }
