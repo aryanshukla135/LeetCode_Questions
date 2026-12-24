@@ -156,6 +156,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0319-bulb-switcher) |
 | [0991-broken-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1201-ugly-number-iii) |
 | [1323-maximum-69-number](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1323-maximum-69-number) |
@@ -673,4 +674,8 @@
 |  |
 | ------- |
 | [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
