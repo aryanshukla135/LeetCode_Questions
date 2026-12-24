@@ -157,6 +157,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0319-bulb-switcher) |
+| [0343-integer-break](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0343-integer-break) |
 | [0991-broken-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1201-ugly-number-iii) |
 | [1323-maximum-69-number](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1323-maximum-69-number) |
@@ -173,6 +174,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0343-integer-break](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0343-integer-break) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
