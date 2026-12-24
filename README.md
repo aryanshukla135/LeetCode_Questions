@@ -156,6 +156,7 @@
 ## Math
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0343-integer-break) |
 | [0991-broken-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0991-broken-calculator) |
@@ -174,6 +175,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0343-integer-break) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -273,6 +275,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0279-perfect-squares) |
 | [0399-evaluate-division](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0399-evaluate-division) |
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
 | [0815-bus-routes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0815-bus-routes) |
@@ -680,4 +683,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0319-bulb-switcher) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
