@@ -60,6 +60,7 @@
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0624-maximum-distance-in-arrays) |
 | [0641-design-circular-deque](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0641-design-circular-deque) |
+| [0646-maximum-length-of-pair-chain](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0731-my-calendar-ii) |
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
@@ -180,6 +181,7 @@
 | [0279-perfect-squares](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0343-integer-break) |
 | [0526-beautiful-arrangement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0526-beautiful-arrangement) |
+| [0646-maximum-length-of-pair-chain](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0650-2-keys-keyboard](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0650-2-keys-keyboard) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -350,6 +352,7 @@
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
+| [0646-maximum-length-of-pair-chain](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0948-bag-of-tokens) |
 | [1094-car-pooling](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1094-car-pooling) |
@@ -526,6 +529,7 @@
 | [0135-candy](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0135-candy) |
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0624-maximum-distance-in-arrays) |
+| [0646-maximum-length-of-pair-chain](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0948-bag-of-tokens) |
 | [0991-broken-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0991-broken-calculator) |
@@ -705,4 +709,8 @@
 |  |
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0526-beautiful-arrangement) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0646-maximum-length-of-pair-chain) |
 <!---LeetCode Topics End-->
