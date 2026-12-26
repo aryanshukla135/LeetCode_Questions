@@ -130,6 +130,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3607-power-grid-maintenance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3607-power-grid-maintenance) |
 | [3623-count-number-of-trapezoids-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3623-count-number-of-trapezoids-i) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3693-climbing-stairs-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3842-toggle-light-bulbs) |
@@ -179,6 +180,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3623-count-number-of-trapezoids-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3623-count-number-of-trapezoids-i) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Dynamic Programming
@@ -380,6 +382,7 @@
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3842-toggle-light-bulbs) |
 ## Graph Theory
@@ -564,6 +567,7 @@
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -670,6 +674,7 @@
 | ------- |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 ## Cartesian Tree
 |  |
 | ------- |
