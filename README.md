@@ -129,6 +129,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3607-power-grid-maintenance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3607-power-grid-maintenance) |
+| [3623-count-number-of-trapezoids-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3623-count-number-of-trapezoids-i) |
 | [3693-climbing-stairs-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3842-toggle-light-bulbs) |
@@ -157,6 +158,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3607-power-grid-maintenance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3607-power-grid-maintenance) |
+| [3623-count-number-of-trapezoids-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3623-count-number-of-trapezoids-i) |
 | [3842-toggle-light-bulbs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
@@ -176,6 +178,7 @@
 | [3360-stone-removal-game](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3623-count-number-of-trapezoids-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3623-count-number-of-trapezoids-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Dynamic Programming
@@ -441,6 +444,7 @@
 |  |
 | ------- |
 | [2101-detonate-the-maximum-bombs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2101-detonate-the-maximum-bombs) |
+| [3623-count-number-of-trapezoids-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3623-count-number-of-trapezoids-i) |
 ## Tree
 |  |
 | ------- |
