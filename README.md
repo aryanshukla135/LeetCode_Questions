@@ -122,6 +122,7 @@
 | [2976-minimum-cost-to-convert-string-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
 | [3243-shortest-distance-after-road-addition-queries-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3349-adjacent-increasing-subarrays-detection-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3349-adjacent-increasing-subarrays-detection-i) |
@@ -364,6 +365,7 @@
 | [1201-ugly-number-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1793-maximum-score-of-a-good-subarray) |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
 | [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3350-adjacent-increasing-subarrays-detection-ii) |
 | [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 ## Sorting
@@ -586,6 +588,7 @@
 | [0526-beautiful-arrangement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0526-beautiful-arrangement) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0898-bitwise-ors-of-subarrays) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -602,6 +605,7 @@
 | [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0732-my-calendar-iii) |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Queue
 |  |
