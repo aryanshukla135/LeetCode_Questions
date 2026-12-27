@@ -79,6 +79,7 @@
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1561-maximum-number-of-coins-you-can-get) |
@@ -365,6 +366,7 @@
 | [0732-my-calendar-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0732-my-calendar-iii) |
 | [1201-ugly-number-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
@@ -589,6 +591,7 @@
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0526-beautiful-arrangement) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0898-bitwise-ors-of-subarrays) |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
@@ -608,6 +611,7 @@
 | [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0732-my-calendar-iii) |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -754,4 +758,8 @@
 |  |
 | ------- |
 | [1023-camelcase-matching](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1023-camelcase-matching) |
+## Sparse Table
+|  |
+| ------- |
+| [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
 <!---LeetCode Topics End-->
