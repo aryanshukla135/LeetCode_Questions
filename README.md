@@ -122,6 +122,7 @@
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
@@ -222,6 +223,7 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0209-minimum-size-subarray-sum) |
 | [2747-count-zero-request-servers](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2747-count-zero-request-servers) |
+| [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -592,6 +594,7 @@
 | [0526-beautiful-arrangement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0526-beautiful-arrangement) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
+| [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
