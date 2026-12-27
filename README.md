@@ -68,6 +68,7 @@
 | [0815-bus-routes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0815-bus-routes) |
 | [0817-linked-list-components](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0817-linked-list-components) |
 | [0839-similar-string-groups](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0839-similar-string-groups) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0948-bag-of-tokens) |
 | [0986-interval-list-intersections](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0986-interval-list-intersections) |
@@ -192,6 +193,7 @@
 | [0526-beautiful-arrangement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0526-beautiful-arrangement) |
 | [0646-maximum-length-of-pair-chain](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0650-2-keys-keyboard](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0650-2-keys-keyboard) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -578,6 +580,7 @@
 |  |
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0526-beautiful-arrangement) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0898-bitwise-ors-of-subarrays) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 ## Bidirectional Search
 |  |
