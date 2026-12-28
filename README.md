@@ -72,6 +72,7 @@
 | [0945-minimum-increment-to-make-array-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0948-bag-of-tokens) |
 | [0986-interval-list-intersections](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0986-interval-list-intersections) |
+| [1014-best-sightseeing-pair](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1014-best-sightseeing-pair) |
 | [1023-camelcase-matching](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1023-camelcase-matching) |
 | [1094-car-pooling](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1094-car-pooling) |
 | [1202-smallest-string-with-swaps](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -205,6 +206,7 @@
 | [0650-2-keys-keyboard](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0650-2-keys-keyboard) |
 | [0808-soup-servings](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0808-soup-servings) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0898-bitwise-ors-of-subarrays) |
+| [1014-best-sightseeing-pair](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1014-best-sightseeing-pair) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
