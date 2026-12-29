@@ -63,6 +63,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0729-my-calendar-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0731-my-calendar-ii) |
+| [0740-delete-and-earn](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0740-delete-and-earn) |
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0815-bus-routes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0815-bus-routes) |
@@ -148,6 +149,7 @@
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
+| [0740-delete-and-earn](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0740-delete-and-earn) |
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
 | [0815-bus-routes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0815-bus-routes) |
 | [0817-linked-list-components](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0817-linked-list-components) |
@@ -204,6 +206,7 @@
 | [0526-beautiful-arrangement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0526-beautiful-arrangement) |
 | [0646-maximum-length-of-pair-chain](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0650-2-keys-keyboard](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0650-2-keys-keyboard) |
+| [0740-delete-and-earn](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0740-delete-and-earn) |
 | [0808-soup-servings](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0808-soup-servings) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1014-best-sightseeing-pair](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1014-best-sightseeing-pair) |
