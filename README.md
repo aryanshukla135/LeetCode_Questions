@@ -137,6 +137,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3607-power-grid-maintenance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3607-power-grid-maintenance) |
 | [3623-count-number-of-trapezoids-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3623-count-number-of-trapezoids-i) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
@@ -224,6 +225,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3693-climbing-stairs-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sliding Window
@@ -436,6 +438,7 @@
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3243-shortest-distance-after-road-addition-queries-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
 | [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3607-power-grid-maintenance](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3607-power-grid-maintenance) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Directed Acyclic Graph
@@ -519,6 +522,7 @@
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2392-build-a-matrix-with-conditions](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2392-build-a-matrix-with-conditions) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Design
 |  |
 | ------- |
@@ -607,6 +611,7 @@
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3209-number-of-subarrays-with-and-value-of-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -762,6 +767,7 @@
 |  |
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0526-beautiful-arrangement) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
