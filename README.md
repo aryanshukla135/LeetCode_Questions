@@ -187,6 +187,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1641-count-sorted-vowel-strings](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1641-count-sorted-vowel-strings) |
+| [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2101-detonate-the-maximum-bombs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2101-detonate-the-maximum-bombs) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2366-minimum-replacements-to-sort-the-array) |
