@@ -98,6 +98,7 @@
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [1943-describe-the-painting](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1943-describe-the-painting) |
 | [2050-parallel-courses-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2050-parallel-courses-iii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2101-detonate-the-maximum-bombs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2101-detonate-the-maximum-bombs) |
@@ -159,6 +160,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1943-describe-the-painting](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1943-describe-the-painting) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2262-total-appeal-of-a-string](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2262-total-appeal-of-a-string) |
@@ -269,6 +271,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1844-replace-all-digits-with-characters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
@@ -514,6 +517,7 @@
 | [0945-minimum-increment-to-make-array-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1267-count-servers-that-communicate](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1267-count-servers-that-communicate) |
 | [1854-maximum-population-year](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1854-maximum-population-year) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
