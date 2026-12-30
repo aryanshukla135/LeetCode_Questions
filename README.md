@@ -153,6 +153,7 @@
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
 | [0740-delete-and-earn](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0740-delete-and-earn) |
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
+| [0763-partition-labels](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0763-partition-labels) |
 | [0815-bus-routes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0815-bus-routes) |
 | [0817-linked-list-components](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0817-linked-list-components) |
 | [0839-similar-string-groups](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0839-similar-string-groups) |
@@ -263,6 +264,7 @@
 | ------- |
 | [0399-evaluate-division](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0399-evaluate-division) |
 | [0752-open-the-lock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0752-open-the-lock) |
+| [0763-partition-labels](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0763-partition-labels) |
 | [0839-similar-string-groups](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0839-similar-string-groups) |
 | [1023-camelcase-matching](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1023-camelcase-matching) |
 | [1202-smallest-string-with-swaps](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -366,6 +368,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0763-partition-labels](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0763-partition-labels) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0948-bag-of-tokens](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0948-bag-of-tokens) |
 | [0986-interval-list-intersections](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0986-interval-list-intersections) |
@@ -581,6 +584,7 @@
 | [0621-task-scheduler](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0624-maximum-distance-in-arrays) |
 | [0646-maximum-length-of-pair-chain](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0646-maximum-length-of-pair-chain) |
+| [0763-partition-labels](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0763-partition-labels) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0948-bag-of-tokens) |
 | [0991-broken-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0991-broken-calculator) |
