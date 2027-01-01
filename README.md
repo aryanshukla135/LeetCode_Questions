@@ -171,6 +171,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2301-match-substring-after-replacement) |
 | [2405-optimal-partition-of-string](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2405-optimal-partition-of-string) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2747-count-zero-request-servers](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2747-count-zero-request-servers) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -533,6 +534,7 @@
 | [1854-maximum-population-year](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1854-maximum-population-year) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Topological Sort
@@ -552,6 +554,7 @@
 | [0731-my-calendar-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0732-my-calendar-iii) |
 | [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2642-design-graph-with-shortest-path-calculator](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2642-design-graph-with-shortest-path-calculator) |
 ## Simulation
 |  |
@@ -660,6 +663,7 @@
 | ------- |
 | [0641-design-circular-deque](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0641-design-circular-deque) |
 | [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
@@ -771,6 +775,7 @@
 |  |
 | ------- |
 | [1670-design-front-middle-back-queue](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1670-design-front-middle-back-queue) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## Brainteaser
 |  |
 | ------- |
