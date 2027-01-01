@@ -287,6 +287,7 @@
 | [2301-match-substring-after-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2301-match-substring-after-replacement) |
 | [2381-shifting-letters-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2381-shifting-letters-ii) |
 | [2405-optimal-partition-of-string](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2405-optimal-partition-of-string) |
+| [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2976-minimum-cost-to-convert-string-i) |
