@@ -104,6 +104,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2101-detonate-the-maximum-bombs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2101-detonate-the-maximum-bombs) |
 | [2104-sum-of-subarray-ranges](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2104-sum-of-subarray-ranges) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
@@ -195,6 +196,7 @@
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2101-detonate-the-maximum-bombs](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2101-detonate-the-maximum-bombs) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
@@ -228,6 +230,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2262-total-appeal-of-a-string](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2262-total-appeal-of-a-string) |
 | [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -241,6 +244,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/0209-minimum-size-subarray-sum) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2747-count-zero-request-servers](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2747-count-zero-request-servers) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3364-minimum-positive-sum-subarray) |
@@ -380,6 +384,7 @@
 | [1023-camelcase-matching](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1023-camelcase-matching) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/1793-maximum-score-of-a-good-subarray) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/aryanshukla135/LeetCode_Questions/tree/master/3983-subsequence-after-one-replacement) |
